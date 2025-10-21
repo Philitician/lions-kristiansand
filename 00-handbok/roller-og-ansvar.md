@@ -1,10 +1,7 @@
 ---
 title: "Roller og ansvar"
 date: "2025-10-19"
-owner: "Daglig leder"
-status: "godkjent"
 tags: ["handbok", "roller"]
-type: "handbook"
 summary: "Hvem gjør hva og hvordan vi fordeler ansvar."
 ---
 

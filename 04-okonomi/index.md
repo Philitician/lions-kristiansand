@@ -2,7 +2,6 @@
 title: "Økonomi"
 summary: "Budsjett, regnskap og fakturaer"
 tags: ["økonomi", "oversikt"]
-type: "index"
 ---
 
 # 💰 Økonomi

@@ -1,10 +1,7 @@
 ---
 title: Hvordan bidra
-summary: De to viktigste arbeidsflytene - legg til en side og oppdater en side.
-stage: reviewed
 tags: ["contributing"]
-nav: true
-aliases: ["Hvordan bidra"]
+summary: De to viktigste arbeidsflytene - legg til en side og oppdater en side.
 ---
 
 **Legg til en side**

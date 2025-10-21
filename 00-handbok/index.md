@@ -2,7 +2,6 @@
 title: "Handbok"
 summary: "Permanent referansemateriale for hvordan vi jobber"
 tags: ["handbok", "oversikt"]
-type: "index"
 ---
 
 # 📚 Handbok

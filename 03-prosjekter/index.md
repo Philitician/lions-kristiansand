@@ -2,7 +2,6 @@
 title: "Prosjekter"
 summary: "Alle aktive og fullførte kundeprosjekter"
 tags: ["prosjekt", "oversikt"]
-type: "index"
 ---
 
 # 🚀 Prosjekter

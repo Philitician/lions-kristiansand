@@ -1,10 +1,7 @@
 ---
 title: "Budsjett 2025"
 date: "2025-10-19"
-owner: "Lars"
-status: "godkjent"
 tags: ["økonomi", "budsjett"]
-type: "budget"
 summary: "Forventet inntekt 40k, kostnader 6k, resultat 34k."
 ---
 

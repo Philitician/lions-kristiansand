@@ -2,7 +2,6 @@
 title: "Ressurser"
 summary: "Verktøy, guider og nyttige lenker"
 tags: ["ressurser", "oversikt"]
-type: "index"
 ---
 
 # 🛠️ Ressurser

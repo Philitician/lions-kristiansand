@@ -1,10 +1,7 @@
 ---
 title: "Konkurransekart"
 date: "2025-10-19"
-owner: "Nora"
-status: "levende-dokument"
 tags: ["research", "konkurranse", "marked"]
-type: "research"
 summary: "Oversikt over konkurrenter, deres tjenester og priser."
 ---
 

@@ -1,10 +1,7 @@
 ---
 title: "Verktøyvalg"
 date: "2025-10-19"
-owner: "Ole"
-status: "godkjent"
 tags: ["research", "verktøy", "teknologi"]
-type: "research"
 summary: "Anbefalte verktøy for kunnskapsbase, design, utvikling og kommunikasjon."
 ---
 

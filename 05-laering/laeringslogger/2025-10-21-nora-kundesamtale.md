@@ -3,7 +3,6 @@ title: "Læringslogg: Nora - 2025-10-21"
 date: "2025-10-21"
 owner: "Nora"
 tags: ["læring", "refleksjon", "salg"]
-type: "learning"
 summary: "Første kundesamtale med Kristiansand Håndball - lærte å lytte mer enn å selge."
 ---
 

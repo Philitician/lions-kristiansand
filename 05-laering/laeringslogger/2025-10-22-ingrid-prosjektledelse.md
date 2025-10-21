@@ -3,7 +3,6 @@ title: "Læringslogg: Ingrid - 2025-10-22"
 date: "2025-10-22"
 owner: "Ingrid"
 tags: ["læring", "refleksjon", "ledelse"]
-type: "learning"
 summary: "Lærte viktigheten av tydelig kommunikasjon og oppgavefordeling."
 ---
 

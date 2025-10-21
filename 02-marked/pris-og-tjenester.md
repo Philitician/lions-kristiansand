@@ -1,10 +1,7 @@
 ---
 title: "Priser og tjenester"
 date: "2025-10-20"
-owner: "Team"
-status: "godkjent"
 tags: ["økonomi", "priser", "salg"]
-type: "handbook"
 summary: "Våre standardpriser og tjenestepakker."
 ---
 

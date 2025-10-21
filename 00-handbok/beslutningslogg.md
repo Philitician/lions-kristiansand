@@ -1,10 +1,7 @@
 ---
 title: "Beslutningslogg"
 date: "2025-10-19"
-owner: "Team"
-status: "levende-dokument"
 tags: ["handbok", "beslutninger"]
-type: "decision-log"
 summary: "Append-only logg over viktige beslutninger teamet har tatt."
 ---
 

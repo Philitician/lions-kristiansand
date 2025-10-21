@@ -2,7 +2,6 @@
 title: "Research og innsikter"
 summary: "Markedsundersøkelser, kundeintervjuer og analyser"
 tags: ["research", "oversikt"]
-type: "index"
 ---
 
 # 🔍 Research og innsikter

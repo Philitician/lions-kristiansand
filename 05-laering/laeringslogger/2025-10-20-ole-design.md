@@ -3,7 +3,6 @@ title: "Læringslogg: Ole - 2025-10-20"
 date: "2025-10-20"
 owner: "Ole"
 tags: ["læring", "refleksjon", "design"]
-type: "learning"
 summary: "Lærte Figma basics og wireframing for Lions-prosjektet."
 ---
 

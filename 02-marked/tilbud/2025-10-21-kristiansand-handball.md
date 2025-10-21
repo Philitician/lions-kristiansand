@@ -2,10 +2,7 @@
 title: "Tilbud: Kristiansand Håndball"
 date: "2025-10-21"
 kunde: "Kristiansand Håndball"
-owner: "Nora"
-status: "sendt"
 tags: ["tilbud", "salg"]
-type: "offer"
 summary: "Tilbud på SoMe-grafikk for sesongstart, 7 500 kr, levering 2 uker."
 ---
 

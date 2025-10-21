@@ -1,10 +1,7 @@
 ---
 title: "Formål og mål"
 date: "2025-10-19"
-owner: "Team"
-status: "godkjent"
 tags: ["handbok"]
-type: "handbook"
 summary: "Vårt hvorfor, hvem vi hjelper, og hvordan vi måler effekt."
 ---
 

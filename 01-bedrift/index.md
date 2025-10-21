@@ -2,7 +2,6 @@
 title: "Bedriftsinformasjon"
 summary: "Om oss, vår profil og kompetanse"
 tags: ["bedrift", "oversikt"]
-type: "index"
 ---
 
 # 🏢 Bedriftsinformasjon

@@ -2,10 +2,7 @@
 title: "Leveranseplan: Lions Kristiansand"
 date: "2025-10-20"
 project: "lions-kristiansand"
-owner: "Ingrid"
 tags: ["leveranse", "plan"]
-type: "delivery-plan"
-status: "godkjent"
 summary: "Detaljert plan for leveranser, milepæler og ansvar."
 ---
 

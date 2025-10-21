@@ -2,7 +2,6 @@
 title: "Marked og salg"
 summary: "Leads, tilbud, priser og markedsstrategi"
 tags: ["salg", "marked", "oversikt"]
-type: "index"
 ---
 
 # 📈 Marked og salg

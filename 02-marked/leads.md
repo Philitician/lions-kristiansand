@@ -1,10 +1,7 @@
 ---
 title: "Leads"
 date: "2025-10-19"
-owner: "Nora"
-status: "levende-dokument"
 tags: ["salg", "leads"]
-type: "tracking"
 summary: "Liste over potensielle kunder og status."
 ---
 

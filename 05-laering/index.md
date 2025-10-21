@@ -2,7 +2,6 @@
 title: "Læring og refleksjon"
 summary: "Personlig læring, retrospektiver og kompetanseutvikling"
 tags: ["læring", "refleksjon", "oversikt"]
-type: "index"
 ---
 
 # 🎓 Læring og refleksjon

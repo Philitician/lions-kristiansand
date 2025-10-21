@@ -2,10 +2,7 @@
 title: "Avtale: Lions Kristiansand"
 date: "2025-10-19"
 project: "lions-kristiansand"
-owner: "Nora"
-status: "godkjent"
 tags: ["avtale", "kontrakt"]
-type: "contract"
 summary: "Signert avtale med omfang, pris og leveransefrister."
 ---
 

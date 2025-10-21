@@ -1,12 +1,9 @@
 ---
 title: "Prosjekt: Lions Kristiansand"
 date: "2025-10-19"
-project: "lions-kristiansand"
 kunde: "Lions Club Kristiansand"
-owner: "Ingrid"
 status: "aktiv"
 tags: ["prosjekt", "kunde", "nettside"]
-type: "project"
 summary: "Nettside og innholdsplan for Lions Kristiansand."
 ---
 
