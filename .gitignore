@@ -9,3 +9,5 @@ Thumbs.db
 # Temporary files
 *.tmp
 ~$*
+.pnpm-store
+node_modules
